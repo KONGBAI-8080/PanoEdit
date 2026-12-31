@@ -27,7 +27,7 @@
 
 
 The PanoEdit pipeline consists of:
-1.  ** Region-Focused Perspective Editing** restricts text--visual attention to the intended region while keeping the viewport surroundings as unchanged context, producing a coarse edit that is reprojected back to the ERP domain as a reference.
+1.  **Region-Focused Perspective Editing** restricts text--visual attention to the intended region while keeping the viewport surroundings as unchanged context, producing a coarse edit that is reprojected back to the ERP domain as a reference.
 2.  **Reference-conditioned ERP refinement**  uses this coarse edit as a reference with dual-adaptive scheduling to obtain a refined edited panorama with correct spherical structure and global consistency.
 
 <p align="center">
@@ -70,7 +70,7 @@ Then you can download the corresponding pre-built wheel and install it following
 | Dataset |
 |:--------|
 | <a href='https://cloud.189.cn/t/zuIfai2MJNbq（访问码：2saw）'>PanoEditData</a> | 
-| <a href='https://github.com/zhonghaoyi/SE360'>PanoEval</a>** (from AAAI 2026 paper *SE360: Semantic Edit in 360° Panoramas via Hierarchical Data Construction*)  | 
+| <a href='https://github.com/zhonghaoyi/SE360'>PanoEval</a> (from AAAI 2026 paper *SE360: Semantic Edit in 360° Panoramas via Hierarchical Data Construction*)  | 
 
 
 ### 3. Inference
@@ -85,7 +85,7 @@ python flux2klein_panoedit.py
 
 # Stage 2: reference-conditioned ERP refinement -> final panorama
 python pano_infer_final.py
-
+```
 
 ## 🤗 Acknowledgement
 This repo is based on [diffusers](https://github.com/huggingface/diffusers). We thank the authors for their valuable contributions to the AIGC community.
