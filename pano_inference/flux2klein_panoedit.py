@@ -23,9 +23,9 @@ import torch.nn.functional as F
 device = "cuda"
 dtype = torch.bfloat16
 FLUX2_KLEIN_BASE_9B_MODEL_PATH = "/data/wyh/models/FLUX.2-klein-base-9B"
-JSONL_PATH = "/home/wyh/code/PanoEdit/panodata/samples_new.jsonl" # 检查好的数据集
+JSONL_PATH = "/home/wyh/code/PanoEdit/panodata/samples.jsonl" # 检查好的数据集
 DATA_ROOT = "/home/wyh/code/PanoEdit/panodata"
-OUTPUT_ROOT = "/home/wyh/code/PanoEdit_github/pano_inference/coarse_edits_res/"
+OUTPUT_ROOT = "/home/wyh/code/PanoEdit/pano_inference/coarse_edits_res/"
 PANORAMA_H = 512
 PANORAMA_W = 1024
 SCALE = 1

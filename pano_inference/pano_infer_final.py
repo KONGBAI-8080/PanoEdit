@@ -660,9 +660,9 @@ def set_seed(seed=42):
 
 set_seed(42)
 
-data_json_file = f"/home/wyh/code/PanoEdit/panodata/samples_new.jsonl" # 优化好的数据集
+data_json_file = f"/home/wyh/code/PanoEdit/panodata/samples.jsonl" # 优化好的数据集
 data_dir = "/home/wyh/code/PanoEdit/panodata"
-init_dir = f"/home/wyh/code/PanoEdit_github/pano_inference/coarse_edits_res"
+init_dir = f"/home/wyh/code/PanoEdit/pano_inference/coarse_edits_res"
 
 
 # ----------------------
@@ -679,7 +679,7 @@ def read_jsonl(file_path):
 
 # 读取数据（一一对应）
 data_list = read_jsonl(data_json_file)    # 任务、指令、图片路径
-res_dir = f"/home/wyh/code/PanoEdit_github/pano_inference/refined_edits_res"
+res_dir = f"/home/wyh/code/PanoEdit/pano_inference/refined_edits_res"
 os.makedirs(res_dir, exist_ok=True)
 cfg = 4.0
 num_steps = 25
@@ -864,7 +864,7 @@ for i, sample in enumerate(data_list):
             z_src=ori_image_latent,         
             z_rep=image_latent,              
             noise=noise_latent,
-            alpha_min_base=2.0,                 
+            alpha_min_base=0.6,                 
             latent_h=32, latent_w=64,
             debug=True,
         )        
