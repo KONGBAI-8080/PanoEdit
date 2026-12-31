@@ -1,0 +1,7 @@
+gradio>=4.40
+numpy
+opencv-python
+py360convert
+requests
+Pillow
+
