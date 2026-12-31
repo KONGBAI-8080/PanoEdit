@@ -2,7 +2,7 @@
 <div align="center">
   <a href='###'><img src='https://img.shields.io/badge/ArXiv-red?logo=arxiv'></a>  &nbsp;
   <a href="https://github.com/KONGBAI-8080/PanoEdit"><img src="https://img.shields.io/badge/Code-9E95B7?logo=github"></a> &nbsp; 
-  <a href='###'><img src='https://img.shields.io/badge/Model-yellow?logo=iCloud'></a> &nbsp; 
+  <a href='https://cloud.189.cn/t/zuIfai2MJNbq（访问码：2saw）'><img src='https://img.shields.io/badge/Model-yellow?logo=iCloud'></a> &nbsp; 
 </div>
 
 > Official PyTorch implementation of **PanoEdit**
